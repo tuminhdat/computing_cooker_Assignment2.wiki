@@ -1,1 +1,4 @@
 ![](https://github.com/tuminhdat/computing_cooker_Assignment2/blob/526cea9eb84d1b3bdc0ef1a84bc72926b1158d4d/src/main/resources/static/davidpic.jpg)
+1. What was the most challenging part of this assignment? The challenge is working with git and merge other people.
+2. In your opinion, what was the most valuable part of this assignment? After the assignment, the valuable part is related to git and work in a team. I know how to do merge and resolve the merge conflicts. 
+3. What about this assignment would you change for the next section? I think the assignment is good with the current knowledge of the student and gives the student a chance to practice learning in class.
